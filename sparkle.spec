@@ -6,7 +6,7 @@
 %global debug_package %{nil}
 
 Name: sparkle
-Version: 1.26.10
+Version: 1.26.11
 Release: %autorelease
 Summary: Another Mihimo GUI
 
